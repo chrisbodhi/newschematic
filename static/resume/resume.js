@@ -1,6 +1,7 @@
 // taken from https://github.com/ozh/github-colors/blob/master/colors.json
 const colorLang = {
     css: "#563d7c",
+    go: "#00add8",
     html: "#e34c26",
     jade: "#0298c3",
     java: "#b07219",
@@ -15,6 +16,7 @@ const colorLang = {
     scm: "#64b970",
     scss: "#1e4aec",
     sh: "#89e051",
+    tf: "#844fba",
     tmpl: "#0298c3",
     ts: "#2b7489",
     tsx: "#2b7489",
@@ -65,6 +67,9 @@ const makeChart = (ctx, logs) => new Chart(ctx, {
 });
 
 document.addEventListener("DOMContentLoaded", () => {
+  const snCtx = document.getElementById("sn").getContext("2d");
+  makeChart(snCtx, data.snLog);
+
   const ddwCtx = document.getElementById("ddw").getContext("2d");
   makeChart(ddwCtx, data.ddwLog);
 

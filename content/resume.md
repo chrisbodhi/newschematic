@@ -22,6 +22,10 @@ _Dabbling_: Rust, Terraform
 ### [ServiceNow](https://www.servicenow.com)
 _Put AI to work_
 
+<canvas id="sn" height="25" aria-label="ServiceNow chart" role="img">
+  <p>Contributions over time, by language, at ServiceNow</p>
+</canvas>
+
 ##### senior software engineer | 2025 to present
 
 - Joined as part of acquisition of data.world
